@@ -66,14 +66,12 @@ tr:hover td{background:#f8fafc}
 .alert-success{background:#dcfce7;color:#166534}.alert-error{background:#fee2e2;color:#991b1b}
 .form-error{color:#991b1b;margin-top:10px}
 .empty{text-align:center;color:#64748b}
-@media(max-width:768px){
-  /* Full-screen image */
-.full-screen-image {
-    width: 100%;
-    height: 100vh;
-    object-fit: contain;
-    display: block;
-    background: #f1f4f8;
+@.full-screen-image {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: contain; /* Shows the whole image; use cover to fill and crop */
 }
   .menu-btn{display:block}
   .sidebar{position:fixed;top:92px;left:-240px;height:100%;transition:left .2s;z-index:10}
